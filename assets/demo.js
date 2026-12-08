@@ -107,8 +107,8 @@
       bar(s.pct) +
       '<p class="st-left">' + (left ? L('Faltam apenas ' + left + (left === 1 ? ' item!' : ' itens!'), 'Only ' + left + (left === 1 ? ' item' : ' items') + ' left!') : L('Tudo no carrinho!', 'Everything is in the cart!')) + '</p>' +
       '<div class="st-money"><p>' + L('Estimado', 'Estimated') + '<span>' + money(s.est) + '</span></p>' +
-      '<p class="r">' + L('Gasto até agora', 'Spent so far') + '<span class="green">' + money(s.spent) + '</span></p></div></div>' +
-      '<div class="card quick"><span class="q-plus">' + IC.plus + '</span><span class="q-ph">' + L('Digitar ou falar item rápido', 'Type or say an item') + '</span>' + IC.scan + IC.mic + '</div>';
+      '<p class="r">' + L('Gasto até agora', 'Spent so far') + '<span class="green">' + money(s.spent) + '</span></p></div>' +
+      '<p class="st-split">' + L('Racha da conta', 'Bill splitting') + '</p></div>';
 
     CATS.forEach(function (c) {
       var its = st.items.filter(function (it) { return it.cat === c.id; });
@@ -128,7 +128,7 @@
       });
       h += '</ul>';
     });
-    h += '</div><span class="fab fab-green" aria-hidden="true">' + IC.plus + '</span>';
+    h += '</div><div class="quick-bar"><div class="card quick"><span class="q-plus">' + IC.plus + '</span><span class="q-ph">' + L('Digitar ou falar item rápido', 'Type or say an item') + '</span>' + IC.scan + IC.mic + '</div></div>';
     return h;
   }
 
